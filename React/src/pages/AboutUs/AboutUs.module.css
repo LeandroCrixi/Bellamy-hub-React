@@ -1,0 +1,48 @@
+.about-us {}
+
+.who-we-are {
+    display: grid;
+    padding: 40px 160px;
+    gap: 60px;
+    grid-template-columns: 500px 1fr;
+}
+
+.img-btn-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.about-us-img img {
+    width: 500px;
+    margin: 100px 50px;
+    border-radius: 30px;
+}
+
+@media screen and (max-width: 820px) {
+    .who-we-are {
+        grid-template-columns: 1fr 1fr;
+        padding: 40px 30px;
+        gap: 20px;
+    }
+
+    .about-us-img img {
+        width: 300px;
+    }
+}
+
+@media screen and (max-width: 420px) {
+    .who-we-are {
+        grid-template-columns: 1fr;
+        padding: 40px 40px;
+        padding-bottom: 50px;
+    }
+
+    .who-we-are h2 {
+        text-align: center;
+    }
+
+    .about-us-img img {
+        margin: 10px auto 50px auto;
+    }
+}

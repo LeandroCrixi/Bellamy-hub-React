@@ -1,0 +1,117 @@
+.header {
+  background: var(--color-header-bg);
+  border-bottom: 1px solid var(--color-border);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem 2rem;
+  position: relative;
+  z-index: 10;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  font-size: var(--font-size-lg);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-primary);
+  text-decoration: none;
+}
+
+.burger {
+  display: none;
+  flex-direction: column;
+  cursor: pointer;
+  width: 2rem;
+  height: 2rem;
+  justify-content: center;
+}
+
+.burger span {
+  height: 3px;
+  width: 100%;
+  background: var(--color-primary);
+  margin: 4px 0;
+  border-radius: 2px;
+  transition: 0.3s;
+}
+
+.menu {
+  display: flex;
+  gap: 1.5rem;
+  align-items: center;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+/* Dropdown styles */
+.dropdown {
+  position: relative;
+}
+
+.dropdownMenu {
+  display: none;
+  position: absolute;
+  left: 0;
+  top: 100%;
+  background: var(--color-header-bg);
+  min-width: 200px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+  border: 1px solid var(--color-border);
+  z-index: 100;
+  flex-direction: column;
+  padding: 0.5rem 0;
+}
+
+.dropdown:hover .dropdownMenu,
+.dropdown:focus-within .dropdownMenu {
+  display: flex;
+}
+
+.dropdownMenu li {
+  width: 100%;
+  padding: 0;
+}
+
+.dropdownMenu a {
+  display: block;
+  padding: 0.5rem 1.5rem;
+  color: var(--color-text);
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.dropdownMenu a:hover {
+  background: var(--color-footer-bg);
+  color: var(--color-primary);
+}
+
+@media (max-width: 768px) {
+  .menu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background: var(--color-header-bg);
+    flex-direction: column;
+    gap: 0;
+    border-bottom: 1px solid var(--color-border);
+  }
+
+  .menu.open {
+    display: flex;
+  }
+
+  .burger {
+    display: flex;
+  }
+
+  .dropdownMenu {
+    position: static;
+    min-width: 100%;
+    box-shadow: none;
+    border: none;
+  }
+}

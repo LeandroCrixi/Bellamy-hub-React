@@ -1,0 +1,21 @@
+:root {
+  --font-family-base: 'Inter', Arial, sans-serif;
+  --font-size-base: 16px;
+  --font-size-lg: 2rem;
+  --font-size-md: 1.25rem;
+  --font-size-sm: 0.875rem;
+  --font-weight-bold: 700;
+  --font-weight-normal: 400;
+}
+
+.text-center {
+  text-align: center;
+}
+
+.font-bold {
+  font-weight: var(--font-weight-bold);
+}
+
+.font-normal {
+  font-weight: var(--font-weight-normal);
+}
